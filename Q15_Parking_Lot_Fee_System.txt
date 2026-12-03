@@ -1,4 +1,4 @@
-Q15. PARKING LOT FEE SYSTEM
+
 
 class Vehicle {
     String plate;
